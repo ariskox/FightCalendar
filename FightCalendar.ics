@@ -798,7 +798,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one174/
 SUMMARY:ONE 174: Qatar
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270325T210000Z
 DESCRIPTION:Promotion: one\nLocation: Aspire Dome\, Doha
 URL:https://www.onefc.com/events/one174/
@@ -1568,7 +1568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-vienna-2027
 SUMMARY:OKTAGON 103: VIENNA
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270220T170000Z
 DESCRIPTION:Promotion: oktagon\nLocation: Wiener Stadthalle\, Wien\, AT
 URL:https://oktagonmma.com/en/events/oktagon-vienna-2027
@@ -1678,7 +1678,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-100-prague
 SUMMARY:OKTAGON 100: JOTKO VS. MURADOV
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20261229T170000Z
 DESCRIPTION:Promotion: oktagon\nLocation: O2 arena\, Prague\, CZ
 URL:https://oktagonmma.com/en/events/oktagon-100-prague
@@ -1941,7 +1941,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-107-dusseldorf
 SUMMARY:OKTAGON INFINITY: DÜSSELDORF
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270515T160000Z
 DESCRIPTION:Promotion: oktagon\nLocation: MERKUR SPIEL-ARENA\, Düsseldorf\, DE
 URL:https://oktagonmma.com/en/events/oktagon-107-dusseldorf
@@ -1996,7 +1996,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 SUMMARY:[UFC] Salkilld vs Saint Denis
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270207T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Afterpay Arena\n\n\n      \n            Sydney Olympic Park NSW\nAustralia
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
@@ -2007,7 +2007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-102-liberec
 SUMMARY:OKTAGON 102: SMOLKOVÁ VS. MENEZES
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270130T170000Z
 DESCRIPTION:Promotion: oktagon\nLocation: Home Credit Arena\, Liberec\, CZ
 URL:https://oktagonmma.com/en/events/oktagon-102-liberec
@@ -2018,7 +2018,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-336
 SUMMARY:[UFC] UFC 336: Van vs Kape
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270131T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Scotiabank Arena\n\n\n      \n            Toronto ON\nCanada
 URL:https://www.ufc.com/event/ufc-336
@@ -2029,7 +2029,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 SUMMARY:[UFC] Rodriguez vs Garcia
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270117T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: American Airlines Center\n\n\n      \n            Dallas\, TX\nUnited States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
@@ -2040,7 +2040,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-184/
 SUMMARY:ONE Friday Fights 184
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270122T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-184/
@@ -2051,7 +2051,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/onefightnight51/
 SUMMARY:ONE Fight Night 51
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270130T020000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/onefightnight51/
@@ -2062,7 +2062,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-185/
 SUMMARY:ONE Friday Fights 185
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270129T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-185/
@@ -2073,7 +2073,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-186/
 SUMMARY:ONE Friday Fights 186
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270205T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-186/
@@ -2084,7 +2084,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-187/
 SUMMARY:ONE Friday Fights 187
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270212T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-187/
@@ -2095,7 +2095,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-188/
 SUMMARY:ONE Friday Fights 188
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270219T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-188/
@@ -2106,7 +2106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-189/
 SUMMARY:ONE Friday Fights 189
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270226T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-189/
@@ -2117,7 +2117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/onefightnight52/
 SUMMARY:ONE Fight Night 52
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270220T020000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/onefightnight52/
@@ -2128,7 +2128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-190/
 SUMMARY:ONE Friday Fights 190
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270305T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-190/
@@ -2139,7 +2139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-191/
 SUMMARY:ONE Friday Fights 191
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270312T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-191/
@@ -2150,7 +2150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/onefightnight53/
 SUMMARY:ONE Fight Night 53
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270306T020000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/onefightnight53/
@@ -2161,7 +2161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-192/
 SUMMARY:ONE Friday Fights 192
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270319T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-192/
@@ -2172,7 +2172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-193/
 SUMMARY:ONE Friday Fights 193
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270402T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-193/
@@ -2183,7 +2183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-7/
 SUMMARY:ONE SAMURAI 7
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270116T080000Z
 DESCRIPTION:Promotion: one\nLocation: EBARA WAVE Arena Ota\, Tokyo
 URL:https://www.onefc.com/events/one-samurai-7/
@@ -2194,7 +2194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-8/
 SUMMARY:ONE SAMURAI 8
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270211T083000Z
 DESCRIPTION:Promotion: one\nLocation: Yokohama Buntai\, Yokohama
 URL:https://www.onefc.com/events/one-samurai-8/
@@ -2205,7 +2205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-9/
 SUMMARY:ONE SAMURAI 9
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270320T083000Z
 DESCRIPTION:Promotion: one\nLocation: EBARA WAVE Arena Ota\, Tokyo
 URL:https://www.onefc.com/events/one-samurai-9/
@@ -2216,7 +2216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-194/
 SUMMARY:ONE Friday Fights 194
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270409T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-194/
@@ -2227,7 +2227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-195/
 SUMMARY:ONE Friday Fights 195
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270423T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-195/
@@ -2238,7 +2238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/onefightnight54/
 SUMMARY:ONE Fight Night 54
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270410T020000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/onefightnight54/
@@ -2249,7 +2249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-196/
 SUMMARY:ONE Friday Fights 196
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270430T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-196/
@@ -2260,7 +2260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-10/
 SUMMARY:ONE SAMURAI 10
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270429T083000Z
 DESCRIPTION:Promotion: one\nLocation: GLION Arena\, Kobe
 URL:https://www.onefc.com/events/one-samurai-10/
@@ -2271,7 +2271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-197/
 SUMMARY:ONE Friday Fights 197
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270507T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-197/
@@ -2282,7 +2282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-11/
 SUMMARY:ONE SAMURAI 11
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270505T083000Z
 DESCRIPTION:Promotion: one\nLocation: Yokohama Buntai\, Yokohama
 URL:https://www.onefc.com/events/one-samurai-11/
@@ -2293,7 +2293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-198/
 SUMMARY:ONE Friday Fights 198
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270514T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-198/
@@ -2304,7 +2304,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-199/
 SUMMARY:ONE Friday Fights 199
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270521T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-199/
@@ -2315,7 +2315,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/onefightnight55/
 SUMMARY:ONE Fight Night 55
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270515T020000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/onefightnight55/
@@ -2326,7 +2326,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-200/
 SUMMARY:The Inner Circle 60
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270528T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-200/
@@ -2359,7 +2359,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/tipsport-cage-game-3
 SUMMARY:TIPSPORT CAGE GAME 3
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270506T173000Z
 DESCRIPTION:Promotion: oktagon\nLocation: BOBYHALL\, Brno\, CZ
 URL:https://oktagonmma.com/en/events/tipsport-cage-game-3
@@ -2370,7 +2370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 SUMMARY:[UFC] Brady vs Bonfim
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270124T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Meta APEX\n\n\n      \n            Las Vegas\, NV\nUnited States
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
@@ -2381,7 +2381,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 SUMMARY:[UFC] Pyfer vs Nickal
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270214T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Rocket Arena\n\n\n      \n            Cleveland\, OH\nUnited States
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
@@ -2392,7 +2392,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-101-stuttgart
 SUMMARY:OKTAGON 101: DALASLAN VS. KINEHAN
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270116T170000Z
 DESCRIPTION:Promotion: oktagon\nLocation: Hanns-Martin-Schleyer-Halle\, Stuttgart\, DE
 URL:https://oktagonmma.com/en/events/oktagon-101-stuttgart
@@ -2403,7 +2403,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-104-ostrava
 SUMMARY:OKTAGON 104: Ostrava
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270306T170000Z
 DESCRIPTION:Promotion: oktagon\nLocation: MUSTANG ARÉNA\, Ostrava\, CZ
 URL:https://oktagonmma.com/en/events/oktagon-104-ostrava
@@ -2414,7 +2414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-337
 SUMMARY:[UFC] UFC 337: Strickland vs Imavov 2
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270221T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Kia Center\n\n\n      \n            Orlando\, FL\nUnited States
 URL:https://www.ufc.com/event/ufc-337
@@ -2425,7 +2425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-106-bratislava
 SUMMARY:OKTAGON 106: BRATISLAVA
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270501T160000Z
 DESCRIPTION:Promotion: oktagon\nLocation: Zimní stadion Ondřeje Nepely\, Bratislava\, SK
 URL:https://oktagonmma.com/en/events/oktagon-106-bratislava
@@ -2436,7 +2436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-100-prague-time
 SUMMARY:OKTAGON TIME
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20261228T150000Z
 DESCRIPTION:Promotion: oktagon\nLocation: O2 universum - kongresové centrum v Praze\, Prague\, CZ
 URL:https://oktagonmma.com/en/events/oktagon-100-prague-time
@@ -2458,7 +2458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-110-berlin
 SUMMARY:OKTAGON: BERLIN 2027
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270724T160000Z
 DESCRIPTION:Promotion: oktagon\nLocation: Uber Arena\, Berlin\, DE
 URL:https://oktagonmma.com/en/events/oktagon-110-berlin
@@ -2469,7 +2469,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-february-27-2027
 SUMMARY:[UFC] TBD vs TBD
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270228T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Meta APEX\n\n\n      \n            Las Vegas\, NV\nUnited States
 URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
@@ -2480,7 +2480,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.ufc.com/event/ufc-fight-night-march-06-2027
 SUMMARY:[UFC] TBD vs TBD
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270307T010000Z
 DESCRIPTION:Promotion: ufc\nLocation: Meta APEX\n\n\n      \n            Las Vegas\, NV\nUnited States
 URL:https://www.ufc.com/event/ufc-fight-night-march-06-2027
@@ -2491,7 +2491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-44/
 SUMMARY:The Inner Circle 44
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270122T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-44/
@@ -2502,7 +2502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-45/
 SUMMARY:The Inner Circle 45
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270129T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-45/
@@ -2513,7 +2513,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-46/
 SUMMARY:The Inner Circle 46
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270205T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-46/
@@ -2524,7 +2524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-47/
 SUMMARY:The Inner Circle 47
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270212T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-47/
@@ -2535,7 +2535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-48/
 SUMMARY:The Inner Circle 48
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270219T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-48/
@@ -2546,7 +2546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-49/
 SUMMARY:The Inner Circle 49
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270226T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-49/
@@ -2557,7 +2557,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-50/
 SUMMARY:The Inner Circle 50
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270305T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-50/
@@ -2568,7 +2568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-51/
 SUMMARY:The Inner Circle 51
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270312T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-51/
@@ -2579,7 +2579,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-52/
 SUMMARY:The Inner Circle 52
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270319T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-52/
@@ -2590,7 +2590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-53/
 SUMMARY:The Inner Circle 53
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270402T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-53/
@@ -2601,7 +2601,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-54/
 SUMMARY:The Inner Circle 54
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270409T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-54/
@@ -2612,7 +2612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-55/
 SUMMARY:The Inner Circle 55
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270423T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-55/
@@ -2623,7 +2623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-56/
 SUMMARY:The Inner Circle 56
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270430T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-56/
@@ -2645,7 +2645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-57/
 SUMMARY:The Inner Circle 57
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270507T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-57/
@@ -2667,7 +2667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-58/
 SUMMARY:The Inner Circle 58
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270514T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-58/
@@ -2689,7 +2689,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-59/
 SUMMARY:The Inner Circle 59
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270521T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-59/
@@ -2711,7 +2711,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-200-2/
 SUMMARY:ONE Friday Fights 200
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270528T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-200-2/
@@ -2722,7 +2722,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-61/
 SUMMARY:The Inner Circle 61
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270604T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-61/
@@ -2733,7 +2733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-201-2/
 SUMMARY:ONE Friday Fights 201
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270604T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-201-2/
@@ -2744,7 +2744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-62/
 SUMMARY:The Inner Circle 62
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270611T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-62/
@@ -2755,7 +2755,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-202/
 SUMMARY:ONE Friday Fights 202
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270611T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-202/
@@ -2766,7 +2766,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-63/
 SUMMARY:The Inner Circle 63
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270618T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-63/
@@ -2777,7 +2777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-203/
 SUMMARY:ONE Friday Fights 203
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270618T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-203/
@@ -2788,7 +2788,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-samurai-12/
 SUMMARY:ONE SAMURAI 12
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270619T083000Z
 DESCRIPTION:Promotion: one\nLocation: Yokohama Buntai\, Yokohama
 URL:https://www.onefc.com/events/one-samurai-12/
@@ -2799,7 +2799,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/the-inner-circle-64/
 SUMMARY:The Inner Circle 64
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270625T113000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/the-inner-circle-64/
@@ -2810,7 +2810,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.onefc.com/events/one-friday-fights-204/
 SUMMARY:ONE Friday Fights 204
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270625T133000Z
 DESCRIPTION:Promotion: one\nLocation: Lumpinee Stadium\, Bangkok
 URL:https://www.onefc.com/events/one-friday-fights-204/
@@ -2821,7 +2821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://oktagonmma.com/en/events/oktagon-108-brno
 SUMMARY:OKTAGON 108: Brno
-DTSTAMP:20261225T050723Z
+DTSTAMP:20261226T050636Z
 DTSTART:20270619T160000Z
 DESCRIPTION:Promotion: oktagon\nLocation: T ARENA\, Brno\, CZ
 URL:https://oktagonmma.com/en/events/oktagon-108-brno
